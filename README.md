@@ -25,4 +25,4 @@ pkg install -y git python
 git clone https://github.com/codexbd04/CodexBD_url_inspector.py.git
 cd CodexBD_url_inspector.py
 pip install -r requirements.txt
-python CodexBD_url_inspctor.py
+python CodexBD_url_inspector.py
